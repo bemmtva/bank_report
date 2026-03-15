@@ -1,0 +1,116 @@
+2026-03-14 22:57:01.172 | INFO     | __main__:parse_rpa:15 - Parsing RpaBank report: /Users/bermetmamatova/Desktop/RPA/rpa_input
+2026-03-14 22:58:50.993 | INFO     | __main__:parse_rpa:15 - Parsing RpaBank report: /Users/bermetmamatova/Desktop/RPA/rpa_input/RpaBank_report.txt
+2026-03-14 22:58:50.995 | SUCCESS  | __main__:parse_rpa:65 - RpaBank parsed: 126 rows
+2026-03-14 22:58:50.995 | INFO     | __main__:parse_pindodo:70 - Parsing Pindodo report: /Users/bermetmamatova/Desktop/RPA/pindodo_input/Pindodo_report.txt
+2026-03-14 22:58:50.997 | SUCCESS  | __main__:parse_pindodo:93 - Pindodo parsed: 122 rows
+2026-03-14 22:58:51.060 | INFO     | __main__:main:159 - Saved: output_rpabank.xlsx
+2026-03-14 22:58:51.077 | INFO     | __main__:main:162 - Saved: output_pindodo.xlsx
+2026-03-14 22:58:51.077 | INFO     | __main__:reconcile:98 - Starting reconciliation...
+2026-03-14 22:58:51.084 | SUCCESS  | __main__:reconcile:144 - Matched: 116 | RpaBank only: 10 | Pindodo only: 6
+2026-03-14 22:58:51.100 | INFO     | __main__:main:168 - Saved reconciliation: reconciliation.xlsx
+2026-03-15 20:33:22.253 | INFO     | __main__:parse_rpa:15 - Parsing RpaBank report: /Users/bermetmamatova/Desktop/RPA/rpa_input/RpaBank_report.txt
+2026-03-15 20:33:22.255 | SUCCESS  | __main__:parse_rpa:65 - RpaBank parsed: 126 rows
+2026-03-15 20:33:22.255 | INFO     | __main__:parse_pindodo:70 - Parsing Pindodo report: /Users/bermetmamatova/Desktop/RPA/pindodo_input/Pindodo_report.txt
+2026-03-15 20:33:22.258 | SUCCESS  | __main__:parse_pindodo:115 - Pindodo parsed: 121 rows
+2026-03-15 20:33:22.326 | INFO     | __main__:main:181 - Saved: output_rpabank.xlsx
+2026-03-15 20:33:22.342 | INFO     | __main__:main:184 - Saved: output_pindodo.xlsx
+2026-03-15 20:33:22.342 | INFO     | __main__:reconcile:120 - Starting reconciliation...
+2026-03-15 20:33:22.350 | SUCCESS  | __main__:reconcile:166 - Matched: 116 | RpaBank only: 10 | Pindodo only: 5
+2026-03-15 20:33:22.365 | INFO     | __main__:main:190 - Saved reconciliation: reconciliation.xlsx
+2026-03-15 20:46:59.336 | INFO     | __main__:parse_rpa:15 - Parsing RpaBank report: /Users/bermetmamatova/Desktop/RPA/rpa_input/RpaBank_report.txt
+2026-03-15 20:46:59.337 | SUCCESS  | __main__:parse_rpa:65 - RpaBank parsed: 126 rows
+2026-03-15 20:46:59.337 | INFO     | __main__:parse_pindodo:70 - Parsing Pindodo report: /Users/bermetmamatova/Desktop/RPA/pindodo_input/Pindodo_report.txt
+2026-03-15 20:46:59.340 | SUCCESS  | __main__:parse_pindodo:115 - Pindodo parsed: 121 rows
+2026-03-15 20:46:59.402 | INFO     | __main__:main:181 - Saved: output_rpabank.xlsx
+2026-03-15 20:46:59.417 | INFO     | __main__:main:184 - Saved: output_pindodo.xlsx
+2026-03-15 20:46:59.417 | INFO     | __main__:reconcile:120 - Starting reconciliation...
+2026-03-15 20:46:59.424 | SUCCESS  | __main__:reconcile:166 - Matched: 116 | RpaBank only: 10 | Pindodo only: 5
+2026-03-15 20:46:59.438 | INFO     | __main__:main:190 - Сохраненная работа: result.xlsx
+2026-03-15 20:54:09.584 | INFO     | __main__:parse_rpa:15 - Parsing RpaBank report: /Users/bermetmamatova/Desktop/RPA/rpa_input/RpaBank_report.txt
+2026-03-15 20:54:09.585 | SUCCESS  | __main__:parse_rpa:65 - RpaBank parsed: 126 rows
+2026-03-15 20:54:09.585 | INFO     | __main__:parse_pindodo:70 - Parsing Pindodo report: /Users/bermetmamatova/Desktop/RPA/pindodo_input/Pindodo_report.txt
+2026-03-15 20:54:09.588 | SUCCESS  | __main__:parse_pindodo:115 - Pindodo parsed: 121 rows
+2026-03-15 20:54:09.649 | INFO     | __main__:main:181 - RPA excel file was saved as: output_rpabank.xlsx
+2026-03-15 20:54:09.664 | INFO     | __main__:main:184 - Pindodo excel file was saves as: output_pindodo.xlsx
+2026-03-15 20:54:09.664 | INFO     | __main__:reconcile:120 - Starting the work :)
+2026-03-15 20:54:09.669 | SUCCESS  | __main__:reconcile:166 - Matched: 116 | RpaBank only: 10 | Pindodo only: 5
+2026-03-15 20:54:09.684 | INFO     | __main__:main:190 - Итоговая работа сохранена как: result.xlsx
+2026-03-15 21:15:49.879 | INFO     | __main__:parse_rpa:15 - Parsing RpaBank report: /Users/bermetmamatova/Desktop/RPA/rpa_input/RpaBank_report.txt
+2026-03-15 21:16:14.052 | INFO     | __main__:parse_rpa:15 - Parsing RpaBank report: /Users/bermetmamatova/Desktop/RPA/RPA/RpaBank_report.txt
+2026-03-15 21:16:14.054 | SUCCESS  | __main__:parse_rpa:65 - RpaBank parsed: 126 rows
+2026-03-15 21:16:14.055 | INFO     | __main__:parse_pindodo:70 - Parsing Pindodo report: /Users/bermetmamatova/Desktop/RPA/PINDODO/Pindodo_report.txt
+2026-03-15 21:16:14.057 | SUCCESS  | __main__:parse_pindodo:115 - Pindodo parsed: 121 rows
+2026-03-15 21:16:14.120 | INFO     | __main__:main:181 - RPA excel file was saved as: output_rpabank.xlsx
+2026-03-15 21:16:14.135 | INFO     | __main__:main:184 - Pindodo excel file was saves as: output_pindodo.xlsx
+2026-03-15 21:16:14.135 | INFO     | __main__:reconcile:120 - Starting the work :)
+2026-03-15 21:16:14.141 | SUCCESS  | __main__:reconcile:166 - Matched: 116 | RpaBank only: 10 | Pindodo only: 5
+2026-03-15 21:16:14.155 | INFO     | __main__:main:190 - Итоговая работа сохранена как: result.xlsx
+2026-03-15 21:17:51.836 | INFO     | __main__:parse_rpa:15 - Parsing RpaBank report: /Users/bermetmamatova/Desktop/RPA/RPA/RpaBank_report.txt
+2026-03-15 21:17:51.837 | SUCCESS  | __main__:parse_rpa:65 - RpaBank parsed: 126 rows
+2026-03-15 21:17:51.837 | INFO     | __main__:parse_pindodo:70 - Parsing Pindodo report: /Users/bermetmamatova/Desktop/RPA/PINDODO/Pindodo_report.txt
+2026-03-15 21:17:51.840 | SUCCESS  | __main__:parse_pindodo:115 - Pindodo parsed: 121 rows
+2026-03-15 21:17:51.881 | INFO     | __main__:main:181 - RPA excel file was saved as: output_rpabank.xlsx
+2026-03-15 21:17:51.897 | INFO     | __main__:main:184 - Pindodo excel file was saves as: output_pindodo.xlsx
+2026-03-15 21:17:51.897 | INFO     | __main__:reconcile:120 - Starting the work :)
+2026-03-15 21:17:51.902 | SUCCESS  | __main__:reconcile:166 - Matched: 116 | RpaBank only: 10 | Pindodo only: 5
+2026-03-15 21:17:51.917 | INFO     | __main__:main:190 - Итоговая работа сохранена как: result.xlsx
+2026-03-15 21:29:40.725 | INFO     | __main__:parse_rpa:15 - Parsing RpaBank report: /Users/bermetmamatova/Desktop/RPA/RPA/RpaBank_report.txt
+2026-03-15 21:29:40.727 | SUCCESS  | __main__:parse_rpa:64 - RpaBank parsed: 126 rows
+2026-03-15 21:29:40.727 | INFO     | __main__:parse_pindodo:69 - Parsing Pindodo report: /Users/bermetmamatova/Desktop/RPA/PINDODO/Pindodo_report.txt
+2026-03-15 21:29:40.729 | SUCCESS  | __main__:parse_pindodo:116 - Pindodo parsed: 121 rows
+2026-03-15 21:29:40.794 | INFO     | __main__:main:181 - RPA excel file was saved as: output_rpabank.xlsx
+2026-03-15 21:29:40.808 | INFO     | __main__:main:184 - Pindodo excel file was saves as: output_pindodo.xlsx
+2026-03-15 21:29:40.808 | INFO     | __main__:reconcile:120 - Starting the work :)
+2026-03-15 21:29:40.816 | SUCCESS  | __main__:reconcile:166 - Matched: 116 | RpaBank only: 10 | Pindodo only: 5
+2026-03-15 21:29:40.830 | INFO     | __main__:main:190 - Итоговая работа сохранена как: result.xlsx
+2026-03-15 21:33:15.591 | INFO     | __main__:parse_rpa:15 - Parsing RpaBank report: /Users/bermetmamatova/Desktop/RPA/RPA/RpaBank_report.txt
+2026-03-15 21:33:15.593 | SUCCESS  | __main__:parse_rpa:64 - RpaBank parsed: 126 rows
+2026-03-15 21:33:15.594 | INFO     | __main__:parse_pindodo:69 - Parsing Pindodo report: /Users/bermetmamatova/Desktop/RPA/PINDODO/Pindodo_report.txt
+2026-03-15 21:33:15.596 | SUCCESS  | __main__:parse_pindodo:125 - Pindodo parsed: 121 rows
+2026-03-15 21:33:15.661 | INFO     | __main__:main:190 - RPA excel file was saved as: output_rpabank.xlsx
+2026-03-15 21:33:15.676 | INFO     | __main__:main:193 - Pindodo excel file was saves as: output_pindodo.xlsx
+2026-03-15 21:33:15.676 | INFO     | __main__:reconcile:129 - Starting the work :)
+2026-03-15 21:33:15.684 | SUCCESS  | __main__:reconcile:175 - Matched: 116 | RpaBank only: 10 | Pindodo only: 5
+2026-03-15 21:33:15.698 | INFO     | __main__:main:199 - Итоговая работа сохранена как: result.xlsx
+2026-03-15 21:38:28.528 | INFO     | __main__:parse_rpa:15 - Parsing RpaBank report: /Users/bermetmamatova/Desktop/RPA/RPA/RpaBank_report.txt
+2026-03-15 21:38:28.530 | SUCCESS  | __main__:parse_rpa:64 - RpaBank parsed: 126 rows
+2026-03-15 21:38:28.530 | INFO     | __main__:parse_pindodo:69 - Parsing Pindodo report: /Users/bermetmamatova/Desktop/RPA/PINDODO/Pindodo_report.txt
+2026-03-15 21:38:28.592 | INFO     | __main__:main:194 - RPA excel file was saved as: output_rpabank.xlsx
+2026-03-15 21:38:28.594 | INFO     | __main__:main:197 - Pindodo excel file was saves as: output_pindodo.xlsx
+2026-03-15 21:38:28.594 | INFO     | __main__:reconcile:133 - Starting the work :)
+2026-03-15 21:39:36.554 | INFO     | __main__:parse_rpa:15 - Parsing RpaBank report: /Users/bermetmamatova/Desktop/RPA/RPA/RpaBank_report.txt
+2026-03-15 21:39:36.554 | SUCCESS  | __main__:parse_rpa:64 - RpaBank parsed: 126 rows
+2026-03-15 21:39:36.555 | INFO     | __main__:parse_pindodo:68 - Parsing Pindodo report: /Users/bermetmamatova/Desktop/RPA/PINDODO/Pindodo_report.txt
+2026-03-15 21:39:36.558 | SUCCESS  | __main__:parse_pindodo:127 - Pindodo parsed: 121 rows
+2026-03-15 21:39:36.620 | INFO     | __main__:main:192 - RPA excel file was saved as: output_rpabank.xlsx
+2026-03-15 21:39:36.635 | INFO     | __main__:main:195 - Pindodo excel file was saves as: output_pindodo.xlsx
+2026-03-15 21:39:36.635 | INFO     | __main__:reconcile:131 - Starting the work :)
+2026-03-15 21:39:36.642 | SUCCESS  | __main__:reconcile:177 - Matched: 116 | RpaBank only: 10 | Pindodo only: 5
+2026-03-15 21:39:36.655 | INFO     | __main__:main:201 - Итоговая работа сохранена как: result.xlsx
+2026-03-15 21:42:24.622 | INFO     | __main__:parse_rpa:15 - Parsing RpaBank report: /Users/bermetmamatova/Desktop/RPA/RPA/RpaBank_report.txt
+2026-03-15 21:42:24.624 | SUCCESS  | __main__:parse_rpa:64 - RpaBank parsed: 126 rows
+2026-03-15 21:42:24.624 | INFO     | __main__:parse_pindodo:68 - Parsing Pindodo report: /Users/bermetmamatova/Desktop/RPA/PINDODO/Pindodo_report.txt
+2026-03-15 21:42:24.627 | SUCCESS  | __main__:parse_pindodo:122 - Pindodo parsed: 121 rows
+2026-03-15 21:42:24.692 | INFO     | __main__:main:187 - RPA excel file was saved as: output_rpabank.xlsx
+2026-03-15 21:42:24.708 | INFO     | __main__:main:190 - Pindodo excel file was saves as: output_pindodo.xlsx
+2026-03-15 21:42:24.708 | INFO     | __main__:reconcile:126 - Starting the work :)
+2026-03-15 21:42:24.717 | SUCCESS  | __main__:reconcile:172 - Matched: 116 | RpaBank only: 10 | Pindodo only: 5
+2026-03-15 21:42:24.731 | INFO     | __main__:main:196 - Итоговая работа сохранена как: result.xlsx
+2026-03-15 21:45:59.542 | INFO     | __main__:parse_rpa:15 - Parsing RpaBank report: /Users/bermetmamatova/Desktop/RPA/RPA/RpaBank_report.txt
+2026-03-15 21:45:59.544 | SUCCESS  | __main__:parse_rpa:64 - RpaBank parsed: 126 rows
+2026-03-15 21:45:59.544 | INFO     | __main__:parse_pindodo:68 - Parsing Pindodo report: /Users/bermetmamatova/Desktop/RPA/PINDODO/Pindodo_report.txt
+2026-03-15 21:45:59.548 | SUCCESS  | __main__:parse_pindodo:119 - Pindodo parsed: 121 rows
+2026-03-15 21:45:59.613 | INFO     | __main__:main:184 - RPA excel file was saved as: output_rpabank.xlsx
+2026-03-15 21:45:59.630 | INFO     | __main__:main:187 - Pindodo excel file was saves as: output_pindodo.xlsx
+2026-03-15 21:45:59.630 | INFO     | __main__:result:123 - Starting the work :)
+2026-03-15 21:45:59.640 | SUCCESS  | __main__:result:169 - Matched: 116 | RpaBank only: 10 | Pindodo only: 5
+2026-03-15 21:45:59.654 | INFO     | __main__:main:193 - Итоговая работа сохранена как: result.xlsx
+2026-03-15 21:46:38.110 | INFO     | __main__:parse_rpa:15 - Parsing RpaBank report: /Users/bermetmamatova/Desktop/RPA/RPA/RpaBank_report.txt
+2026-03-15 21:46:38.111 | SUCCESS  | __main__:parse_rpa:64 - RpaBank parsed: 126 rows
+2026-03-15 21:46:38.111 | INFO     | __main__:parse_pindodo:68 - Parsing Pindodo report: /Users/bermetmamatova/Desktop/RPA/PINDODO/Pindodo_report.txt
+2026-03-15 21:46:38.114 | SUCCESS  | __main__:parse_pindodo:116 - Pindodo parsed: 121 rows
+2026-03-15 21:46:38.156 | INFO     | __main__:main:181 - RPA excel file was saved as: output_rpabank.xlsx
+2026-03-15 21:46:38.171 | INFO     | __main__:main:184 - Pindodo excel file was saves as: output_pindodo.xlsx
+2026-03-15 21:46:38.171 | INFO     | __main__:result:120 - Starting the work :)
+2026-03-15 21:46:38.176 | SUCCESS  | __main__:result:166 - Matched: 116 | RpaBank only: 10 | Pindodo only: 5
+2026-03-15 21:46:38.190 | INFO     | __main__:main:190 - Итоговая работа сохранена как: result.xlsx

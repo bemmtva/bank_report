@@ -1,0 +1,5 @@
+venv/
+build/
+*.spec
+__pycache__/
+*.log
